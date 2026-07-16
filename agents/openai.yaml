@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Products with AI"
+  short_description: "Turn product intent into buildable designs"
+  default_prompt: "Use $design-products-with-ai to turn this product idea into a coherent, buildable design and refine it without losing approved decisions."
